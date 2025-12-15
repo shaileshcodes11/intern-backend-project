@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Intern Project - Auth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="auth-container">
+  <!-- Registration Form -->
+  <div id="register-form">
+    <h2>Register</h2>
+    <input type="text" id="r-username" placeholder="Username">
+    <input type="email" id="r-email" placeholder="Email">
+    <input type="password" id="r-password" placeholder="Password">
+    <input type="password" id="r-password2" placeholder="Confirm Password">
+    <button onclick="register()">Register</button>
+    <div class="alert" id="register-alert"></div>
+    <div class="success" id="register-success"></div>
+    <p class="toggle-text">
+      Already have an account? 
+      <span onclick="showLogin()">Login here</span>
+    </p>
+  </div>
+
+  <!-- Login Form -->
+  <div id="login-form" style="display:none;">
+    <h2>Login</h2>
+    <input id="l-email" placeholder="Email">
+    <input id="l-password" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <div class="alert" id="login-alert"></div>
+    <div class="success" id="login-success"></div>
+    <p class="toggle-text">
+      Don't have an account? 
+      <span onclick="showRegister()">Register here</span>
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+  function showLogin() {
+    document.getElementById('register-form').style.display = 'none';
+    document.getElementById('login-form').style.display = 'block';
+  }
+
+  function showRegister() {
+    document.getElementById('login-form').style.display = 'none';
+    document.getElementById('register-form').style.display = 'block';
+  }
+</script>
+
+</body>
+</html>

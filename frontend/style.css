@@ -1,0 +1,157 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Center container */
+.container {
+  background-color: #fff;
+  padding: 30px 40px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 350px;
+  /* Clear floats for header elements */
+}
+
+.container::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Headings */
+h2, h3 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input, input#task-title {
+  display: block;
+  margin: 10px 0;
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+input:focus, input#task-title:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+  outline: none;
+}
+
+/* Buttons */
+button {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 12px 20px;
+  width: 100%;
+  background: linear-gradient(90deg, #4caf50, #45a049);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #45a049, #3e8e41);
+  transform: translateY(-2px);
+}
+
+/* Logout button */
+button[onclick="logout()"] {
+  float: right;
+  width: auto;
+  background: #e74c3c;
+}
+
+button[onclick="logout()"]:hover {
+  background: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Task List Cards */
+ul#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul#task-list li {
+  background-color: #ffffff;
+  margin: 10px 0;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+ul#task-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* Delete button for tasks */
+ul#task-list li button {
+  background-color: #f44336;
+  padding: 6px 12px;
+  font-size: 14px;
+  width: auto;
+}
+
+ul#task-list li button:hover {
+  background-color: #e53935;
+}
+
+/* Alerts and Success messages */
+.alert, .success {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.alert {
+  color: #e74c3c;
+}
+
+.success {
+  color: #27ae60;
+}
+
+/* Toggle text (for login/register pages) */
+.toggle-text {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.toggle-text span {
+  color: #1e90ff; /* Different color for clickable text */
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none; /* Remove default underline */
+  transition: all 0.3s ease;
+}
+
+.toggle-text span:hover {
+  text-decoration: underline; /* Underline on hover */
+  color: #3742fa; /* Slight color change on hover */
+}

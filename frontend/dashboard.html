@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h2>Task Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+
+  <h3>Add Task</h3>
+  <input id="task-title" placeholder="Task title">
+  <button onclick="addTask()">Add</button>
+
+  <h3>My Tasks</h3>
+  <ul id="task-list"></ul>
+
+  <div class="alert" id="task-alert"></div>
+  <div class="success" id="task-success"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
